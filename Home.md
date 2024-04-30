@@ -38,7 +38,7 @@ flowchart LR
 ```
 # Каталог примеров
 
-[Пример "быстрый старт"](./Example/QuckStart/QuickStart.md)
+[Пример "быстрый старт"](./QuckStart/QuickStart.md)
 
 
 # <a id="install"></a> Установка
